@@ -104,4 +104,4 @@ SELECT COUNT(*)
 FROM procedures_history ph 
 WHERE ph.ProcedureDate = '2016-01-12';
 
--- Seven procedures occured on 2016-01-12.
+-- Seven procedures occurred on 2016-01-12.
